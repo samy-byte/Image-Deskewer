@@ -1,0 +1,9 @@
+# Image Deskew and Scale Tool - Dependencies
+# Core libraries
+pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# For building executable (optional)
+pyinstaller>=6.0.0
+auto-py-to-exe>=2.40.0
